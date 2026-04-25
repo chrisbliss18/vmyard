@@ -1,0 +1,31 @@
+# Local editor and assistant state
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+.claude/
+
+# Go build and test output
+/vmyard
+/bin/
+/build/
+/dist/
+*.test
+*.out
+coverage.out
+
+# vmyard runtime/generated artifacts
+*.iso
+*.img
+*.img.xz
+*.qcow
+*.qcow2
+*.qcow2.xz
+*.raw
+*.part
+*.meta.json
+
+# Local config copies
+config.yaml
+config.yaml.bak
